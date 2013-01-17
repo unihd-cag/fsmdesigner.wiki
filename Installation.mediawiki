@@ -14,7 +14,7 @@ You can choose between stable and development versions:
 ==== Stable Releases ====
 
 Actual Versions: 
-- 5.2.0
+* 5.2.0
 
 To add the repository and have the signing key fetched, execute the following command:
 
@@ -46,7 +46,7 @@ The supported distributions are:
 ==== Development Snapshots (~daily build) ====
 
 Actual versions: 
-- 5.2.1
+* 5.2.1
 
 To add the repository and have the signing key fetched, execute the following command:
 
