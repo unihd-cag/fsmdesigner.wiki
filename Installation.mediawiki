@@ -1,0 +1,100 @@
+== From Source ==
+
+
+[TODO] 
+Code is available through sourceforge code
+
+== Binary Distributions ==
+
+=== Ubuntu over Launchpad ===
+
+Ubuntu Packages are build by the fsmdesigner launchpad project hosted at: https://launchpad.net/fsmdesigner
+You can choose between stable and development versions:
+
+==== Stable Releases ====
+
+Actual Versions: 
+- 5.2.0
+
+To add the repository and have the signing key fetched, execute the following command:
+
+  sudo add-apt-repository ppa:richard-leys/fsmdesigner
+
+
+Then to install:
+
+  aptitude update
+  aptitude install fsmdesigner
+
+The supported distributions are:
+
+* Precise (Next ubuntu release, not tested)
+
+  deb http://ppa.launchpad.net/richard-leys/fsmdesigner/ubuntu precise main 
+  deb-src http://ppa.launchpad.net/richard-leys/fsmdesigner/ubuntu precise main
+
+* Oneiric
+
+  deb http://ppa.launchpad.net/richard-leys/fsmdesigner/ubuntu oneiric main 
+  deb-src http://ppa.launchpad.net/richard-leys/fsmdesigner/ubuntu oneiric main
+
+* Natty
+
+  deb http://ppa.launchpad.net/richard-leys/fsmdesigner/ubuntu natty main 
+  deb-src http://ppa.launchpad.net/richard-leys/fsmdesigner/ubuntu natty main
+
+==== Development Snapshots (~daily build) ====
+
+Actual versions: 
+- 5.2.1
+
+To add the repository and have the signing key fetched, execute the following command:
+
+  sudo add-apt-repository ppa:richard-leys/fsmdesigner-daily
+
+Then to install:
+
+  aptitude update
+  aptitude install fsmdesigner
+
+
+The supported distributions are:
+
+* Precise (Next ubuntu release, not tested)
+
+  deb http://ppa.launchpad.net/richard-leys/fsmdesigner-daily/ubuntu precise main 
+  deb-src http://ppa.launchpad.net/richard-leys/fsmdesigner-daily/ubuntu precise main
+
+* Oneiric
+
+  deb http://ppa.launchpad.net/richard-leys/fsmdesigner-daily/ubuntu oneiric main 
+  deb-src http://ppa.launchpad.net/richard-leys/fsmdesigner-daily/ubuntu oneiric main
+
+* Natty
+
+  deb http://ppa.launchpad.net/richard-leys/fsmdesigner-daily/ubuntu natty main 
+  deb-src http://ppa.launchpad.net/richard-leys/fsmdesigner-daily/ubuntu natty main
+
+==== Adding the repository to your system manually ====
+
+The easiest solution to add one of the fsmdesigner repository to your system, is to use the add-apt-repository.
+However, sometimes this command fails to succeed, you then need to do follow the folloing steps:
+
+1. Add the repository information to your apt sources:
+
+  Create a new file in: /etc/apt/sources.list.d/fsmdesigner.list
+  Copy the full repository location provided here under (the lines starting with deb)
+
+2. Update the signing keys
+
+  [TODO]
+
+
+=== Debian packages ===
+
+Debian packages will be build and uploaded to a repository in a short time
+
+=== Windows ===
+
+The source package has support for windows cross-compilation.
+Windows binaries/installer will be uploaded to the sourceforge files
