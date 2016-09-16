@@ -1,3 +1,3 @@
-Welcome to the fsmdesigner wiki!
+Welcome to the FSM Designer wiki!
 
-We are moving from Sourceforge, so be patien :)
+The FSM Designer is a tool for interactive design of finite state machines. It allows you to create your FSMs via a graphical user interface including states, transitions, hypertransitions, links and joins. Additionally, you are able to verify your FSMs directly at any point in time during the development. Finally, your FSMs are translated to Verilog, a hardware description language.
