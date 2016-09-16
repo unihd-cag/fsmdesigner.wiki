@@ -33,6 +33,49 @@ To start the FSM Designer simply execute the command:
   ./fsmdesigner
 
 
+== Building from Source using Vagrant and VirtualBox ==
 
+If you were not able to build the FSM Designer manually or you just want to build it on a virtual machine, you can simply use Vagrant. The repository contains a vagrantfile and the corresponding ansible playbook.
 
+=== Prerequisites ===
+
+To be able to build The FSM Designer using Vagrant, you need the following packages:
+
+* virtualbox
+* vagrant
+* ansible
+
+=== Using Vagrant to build FSM Designer ===
+
+After installing all necessary packages you can now clone the repository from github:
+
+  git clone https://github.com/unihd-cag/fsmdesigner.git 
+
+Now navigate to the following folder:
+
+  cd fsmdesigner/ci_and_vms/vagrant/ubuntu14_64
+
+To create and configure the virtual machine, execute the following command:
+
+  vagrant up
+
+The command above will automatically build the FSM Designer for you according to the ansible playblook (this can take a while). After that you can SSH into the the running virtual machine using the command: 
+
+  vagrant ssh
+
+You are now on the virtual machine, navigate to the following folder:
+
+  cd fsmd/cpp/build
+
+To start the FSM Designer simply execute the command:
+
+  ./fsmdesigner
+
+To leave the virtual machine, run the command:
+
+  exit
+
+And to shut it down, run:
+
+  vagrant halt
 
