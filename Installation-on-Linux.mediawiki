@@ -1,0 +1,38 @@
+== Building from Source ==
+
+=== Prerequisites ===
+
+In order to be able to build The FSM Designer from source, you need the following packages:
+
+* build-essentials
+* cmake
+* qt4-default
+* git
+
+=== Building FSM Designer with CMake ===
+
+After installing all necessary packages you can now clone the repository from github:
+
+  git clone https://github.com/unihd-cag/fsmdesigner.git 
+
+Now navigate to the following folder:
+
+  cd fsmdesigner/cpp
+
+And execute the following two commands:
+
+  cmake .
+  make
+
+You can now find the executable file in the following folder:
+
+  cd build
+
+To start the FSM Designer simply execute the command:
+
+  ./fsmdesigner
+
+
+
+
+
