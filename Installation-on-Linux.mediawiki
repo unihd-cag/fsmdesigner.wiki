@@ -2,7 +2,7 @@
 
 === Prerequisites ===
 
-In order to be able to build The FSM Designer from source, you need the following packages:
+To be able to build The FSM Designer from source, you need the following packages:
 
 * build-essentials
 * cmake
